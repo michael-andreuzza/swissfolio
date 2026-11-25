@@ -4,6 +4,14 @@ import BaseHead from "../components/BaseHead.astro";
 
 <html lang="en" class="selection:bg-secondary selection:text-secondary">
   <head>
+    <script is:inline>
+      (function () {
+        if (window.top !== window.self) return;
+        var h = location.hostname;
+        if (h === "localhost" || h === "127.0.0.1") return;
+        location.replace("https://lexingtonthemes.com/viewports/swissfolio");
+      })();
+    </script>
     <BaseHead />
   </head>
 
